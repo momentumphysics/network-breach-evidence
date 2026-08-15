@@ -1,0 +1,1 @@
+All timestamps in gateway.journal are UTC. Edge collector retains Asia/Jakarta local time. PID 4182 was reassigned after cache-rebuild exited at 03:14Z.

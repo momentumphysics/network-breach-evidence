@@ -1,0 +1,10 @@
+{
+  "README.txt": "00feedc82f0002bfe248316703f0da060e4a8df63763c40957b71b48635a03fc",
+  "bundles/sealed.bundle": "b254f3e707142017a2fdce5abb0159d0d658035939bfb2526c82224c26a9e942",
+  "captures/gateway-egress.pcap": "ed8abc2bced222e3ba1bea724e39b61e217250df9ce27e1c54d1149c59e3dfd9",
+  "container/overlay.tar.zst": "f69f8990bef9874057ed4f37ab5ac6022cc943b36350ac721fa0b9f1df014539",
+  "endpoint-journal/edge-access.log": "ec30d9c397f3300f0f4e98d6d8bdb6a9814ce4a676bcb832a0456c4e686686e5",
+  "endpoint-journal/gateway.journal.jsonl": "854af8f1f36e42935ea706aaf5ad6b36b1bf5f5996d6086eaadbb33b5551664b",
+  "endpoint-journal/incident-notes.txt": "017607a1fab060d5ba4b021cb511b0709bfbc545f9d2df608c70f0d049b89b14",
+  "memory/gateway.slice": "4415f5277032e7b99044ea5436a09b50efa2741bd180f99fbdb89e4ca46a364d"
+}

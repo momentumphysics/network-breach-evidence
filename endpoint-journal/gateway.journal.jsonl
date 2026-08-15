@@ -1,0 +1,45 @@
+{"message": "upstream health probe", "pid": 4061, "ts": "2026-05-19T03:10:00.000Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4061, "ts": "2026-05-19T03:10:07.001Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4061, "ts": "2026-05-19T03:10:14.002Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4061, "ts": "2026-05-19T03:10:21.003Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4061, "ts": "2026-05-19T03:10:28.004Z", "unit": "gateway.service"}
+{"message": "upstream health probe", "pid": 4061, "ts": "2026-05-19T03:10:35.005Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4061, "ts": "2026-05-19T03:11:42.006Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4061, "ts": "2026-05-19T03:11:49.007Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4061, "ts": "2026-05-19T03:11:56.008Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4061, "ts": "2026-05-19T03:11:03.009Z", "unit": "gateway.service"}
+{"message": "upstream health probe", "pid": 4061, "ts": "2026-05-19T03:11:10.010Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4061, "ts": "2026-05-19T03:11:17.011Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4061, "ts": "2026-05-19T03:12:24.012Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4061, "ts": "2026-05-19T03:12:31.013Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4061, "ts": "2026-05-19T03:12:38.014Z", "unit": "gateway.service"}
+{"message": "upstream health probe", "pid": 4061, "ts": "2026-05-19T03:12:45.015Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4061, "ts": "2026-05-19T03:12:52.016Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4061, "ts": "2026-05-19T03:12:59.017Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4182, "ts": "2026-05-19T03:13:06.018Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4182, "ts": "2026-05-19T03:13:13.019Z", "unit": "gateway.service"}
+{"message": "upstream health probe", "pid": 4182, "ts": "2026-05-19T03:13:20.020Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4182, "ts": "2026-05-19T03:13:27.021Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4182, "ts": "2026-05-19T03:13:34.022Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4182, "ts": "2026-05-19T03:13:41.023Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4182, "ts": "2026-05-19T03:14:48.024Z", "unit": "gateway.service"}
+{"message": "upstream health probe", "pid": 4182, "ts": "2026-05-19T03:14:55.025Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4182, "ts": "2026-05-19T03:14:02.026Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4182, "ts": "2026-05-19T03:14:09.027Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4182, "ts": "2026-05-19T03:14:16.028Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4182, "ts": "2026-05-19T03:14:23.029Z", "unit": "gateway.service"}
+{"message": "upstream health probe", "pid": 4182, "ts": "2026-05-19T03:15:30.030Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4182, "ts": "2026-05-19T03:15:37.031Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4182, "ts": "2026-05-19T03:15:44.032Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4182, "ts": "2026-05-19T03:15:51.033Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4182, "ts": "2026-05-19T03:15:58.034Z", "unit": "gateway.service"}
+{"message": "upstream health probe", "pid": 4182, "ts": "2026-05-19T03:15:05.035Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4182, "ts": "2026-05-19T03:16:12.036Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4182, "ts": "2026-05-19T03:16:19.037Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4182, "ts": "2026-05-19T03:16:26.038Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4182, "ts": "2026-05-19T03:16:33.039Z", "unit": "gateway.service"}
+{"message": "upstream health probe", "pid": 4182, "ts": "2026-05-19T03:16:40.040Z", "unit": "gateway.service"}
+{"message": "cache rotation completed", "pid": 4182, "ts": "2026-05-19T03:16:47.041Z", "unit": "gateway.service"}
+{"boot_id": "b7ca4f1d-330e-4ce4-9bf8-0182d4e84ca1", "invocation_id": "35ebc1c2b79e4e2daa64815dca6e0e52", "message": "accepted downstream fd=27 peer=192.0.2.44:53312", "pid": 4182, "ts": "2026-05-19T03:17:42.018Z", "unit": "gateway.service"}
+{"message": "stream=3 cache write deferred tick=1779151062026000", "pid": 4182, "ts": "2026-05-19T03:17:42.031Z", "unit": "gateway.service"}
+{"message": "commodity C2 beacon observed on host=10.42.0.12", "pid": 4061, "ts": "2026-05-19T03:18:01.012Z", "unit": "endpoint-agent.service"}
